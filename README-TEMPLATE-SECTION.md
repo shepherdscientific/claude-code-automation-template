@@ -10,6 +10,7 @@ This project uses an agentic AI workflow with Claude Code for structured, specif
 
 ### Quick Start for AI Agents
 
+**Manual Mode**:
 ```bash
 # First time in this codebase? Understand the project
 /context-prime
@@ -28,6 +29,12 @@ This project uses an agentic AI workflow with Claude Code for structured, specif
 
 # Validate and mark features as complete
 /tester
+```
+
+**Autonomous Mode**:
+```bash
+# Run entire spec queue autonomously
+/master-orchestrator
 ```
 
 ### Workflow Overview
@@ -50,13 +57,16 @@ This project uses an agentic AI workflow with Claude Code for structured, specif
 .
 ├── .claude/                    # AI agent commands
 │   ├── claude_code_rules.md   # Project coding standards
+│   ├── settings.local.json.template # Automation settings
 │   └── commands/              # Slash command definitions
 │       ├── context-prime.md
 │       ├── plan-draft.md
 │       ├── coder.md
 │       ├── unit-test-designer.md
 │       ├── tester.md
-│       └── spec-queue-manager.md
+│       ├── spec-queue-manager.md
+│       ├── master-orchestrator.md
+│       └── template-adapt.md
 ├── ai-docs/                   # AI persistent memory
 │   ├── third-party-apis.md   # External API documentation
 │   ├── custom-patterns.md    # Project-specific patterns
@@ -105,6 +115,7 @@ For a shorter README section:
 This project uses Claude Code with a spec-driven workflow.
 
 **Quick start**: `/context-prime` → `/plan-draft` → `/coder` → `/unit-test-designer` → `/tester`
+**Autonomous**: `/master-orchestrator` (runs entire workflow automatically)
 
 See [AI-WORKFLOW-QUICKSTART.md](./AI-WORKFLOW-QUICKSTART.md) for details.
 

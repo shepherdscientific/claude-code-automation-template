@@ -1,0 +1,286 @@
+# Claude Code Automation Template
+
+> **Transform your development workflow with AI-powered automation**
+
+A production-ready template for implementing agentic AI development workflows in any codebase using Claude Code. Features 7 specialized AI agents, spec-driven development, and persistent AI memory.
+
+[![Use this template](https://img.shields.io/badge/Use%20this%20template-2ea44f?style=for-the-badge)](../../generate)
+
+---
+
+## ✨ What You Get
+
+### 🤖 7 Specialized AI Agents
+
+Pre-configured slash commands that orchestrate your entire development workflow:
+
+| Command | Purpose | When to Use |
+|---------|---------|-------------|
+| `/context-prime` | Analyze and understand codebase | First time in project, or when lost |
+| `/plan-draft` | Create detailed feature spec | Starting a new feature |
+| `/coder` | Implement a specification | Spec is marked "Planned" |
+| `/unit-test-designer` | Write comprehensive tests | Code complete, needs tests |
+| `/tester` | Validate implementation | Tests written, ready to validate |
+| `/spec-queue-manager` | Maintain queue health | Weekly check-ins |
+| `/master-orchestrator` | **Autonomous multi-spec execution** | Run development on autopilot |
+
+### 📚 Persistent AI Memory
+
+Three living documentation files that AI agents read and update:
+
+- **`third-party-apis.md`** - External API integrations and usage
+- **`custom-patterns.md`** - Project-specific code patterns
+- **`implementation-notes.md`** - Technical decisions and gotchas
+
+### 📋 Spec-Driven Development
+
+Every feature starts with a detailed, executable specification:
+
+```
+User: "Add user authentication"
+  ↓
+/plan-draft → Creates specs/001-user-authentication.md
+  ↓
+/coder → Implements per spec
+  ↓
+/unit-test-designer → Writes tests
+  ↓
+/tester → Validates
+  ↓
+Done ✅
+```
+
+Or run it all autonomously:
+
+```
+/master-orchestrator
+```
+
+The Master Orchestrator will work through your entire spec queue, making intelligent decisions about priorities, test failures, and when to move forward vs fix issues.
+
+---
+
+## 🚀 Quick Start
+
+### Option 1: Use as GitHub Template (Recommended)
+
+1. **Click "Use this template"** at the top of this page
+2. **Clone your new repo**:
+   ```bash
+   git clone https://github.com/YOUR_USERNAME/YOUR_PROJECT_NAME.git
+   cd YOUR_PROJECT_NAME
+   ```
+3. **Run the setup script** (optional but recommended):
+   ```bash
+   chmod +x setup-template.sh
+   ./setup-template.sh
+   ```
+4. **Or manually customize**:
+   - Update `.claude/claude_code_rules.md` with your tech stack
+   - Populate `ai-docs/` with your project patterns
+   - Run `/template-adapt` in Claude Code for AI-assisted customization
+
+### Option 2: Copy to Existing Project
+
+```bash
+# From your existing project directory
+cd /path/to/your/project
+
+# Copy template files (adjust path to where you cloned this template)
+cp -r /path/to/claude-code-automation-template/.claude .
+cp -r /path/to/claude-code-automation-template/ai-docs .
+cp -r /path/to/claude-code-automation-template/specs .
+cp /path/to/claude-code-automation-template/AI-WORKFLOW-QUICKSTART.md .
+
+# Run customization helper in Claude Code
+/template-adapt
+```
+
+### Option 3: Using GitHub CLI
+
+```bash
+# Create a new project from this template
+gh repo create my-awesome-project --template YOUR_USERNAME/claude-code-automation-template --public
+
+# Clone and customize
+cd my-awesome-project
+./setup-template.sh
+```
+
+---
+
+## 🎯 Key Benefits
+
+- **✅ Consistency** - AI agents follow your documented patterns
+- **✅ Quality** - Every feature includes comprehensive tests
+- **✅ Traceability** - Track all work through the spec queue
+- **✅ Onboarding** - New AI agents (or humans) run `/context-prime` to understand everything
+- **✅ Automation** - `/master-orchestrator` can work through your entire backlog autonomously
+
+---
+
+## 📖 Documentation
+
+- **[TEMPLATE-README.md](./TEMPLATE-README.md)** - Comprehensive template documentation
+- **[SETUP.md](./SETUP.md)** - Detailed setup and customization guide
+- **[AI-WORKFLOW-QUICKSTART.md](./AI-WORKFLOW-QUICKSTART.md)** - User workflow guide
+- **[AUTOMATION-GUIDE.md](./AUTOMATION-GUIDE.md)** - Deep dive on automation levels and trade-offs
+- **[README-TEMPLATE-SECTION.md](./README-TEMPLATE-SECTION.md)** - Section to add to your project's README
+
+---
+
+## 🏗️ What Gets Created
+
+```
+your-project/
+├── .claude/
+│   ├── claude_code_rules.md              # 👈 CUSTOMIZE THIS
+│   ├── settings.local.json.template      # 👈 COPY & CONFIGURE
+│   └── commands/
+│       ├── context-prime.md              # Codebase analyzer
+│       ├── plan-draft.md                 # Spec creator
+│       ├── coder.md                      # Implementation agent
+│       ├── unit-test-designer.md         # Test writer
+│       ├── tester.md                     # Validator
+│       ├── spec-queue-manager.md         # Queue manager
+│       ├── master-orchestrator.md        # Autonomous executor
+│       └── template-adapt.md             # Setup helper
+├── ai-docs/
+│   ├── third-party-apis.md               # 👈 POPULATE THIS
+│   ├── custom-patterns.md                # 👈 POPULATE THIS
+│   └── implementation-notes.md           # 👈 POPULATE THIS
+├── specs/
+│   ├── README.md                         # Auto-updated spec queue
+│   └── template.md                       # Spec structure
+└── setup-template.sh                     # Setup automation script
+```
+
+---
+
+## 💡 Usage Example
+
+### Typical Workflow
+
+```bash
+# First time setup
+/context-prime
+
+# Create a feature spec
+/plan-draft
+# → "I need user authentication with JWT"
+# → Creates specs/001-user-authentication.md
+
+# Implement the spec
+/coder
+# → Reads specs/001-*.md, implements code
+
+# Write tests
+/unit-test-designer
+# → Writes comprehensive tests
+
+# Validate
+/tester
+# → Runs tests, marks spec "Done" ✅
+
+# Or run it all autonomously
+/master-orchestrator
+# → Works through entire spec queue autonomously
+```
+
+### Autonomous Development Mode
+
+The Master Orchestrator can run your entire development workflow autonomously:
+
+```bash
+/master-orchestrator
+```
+
+It will:
+- 🔍 Analyze the spec queue
+- 📝 Implement the highest priority spec
+- 🧪 Run tests and quality checks
+- ✅ Mark specs complete or needs-fix
+- 🔄 Loop until all specs done or safety limits reached
+- 📊 Log all decisions for human review
+
+See [AUTOMATION-GUIDE.md](./AUTOMATION-GUIDE.md) for setup, safety settings, and best practices.
+
+---
+
+## ⚙️ Customization Required
+
+This is a **template**, not a turnkey solution. You must customize:
+
+1. **`.claude/claude_code_rules.md`** - Your tech stack, patterns, conventions
+2. **`ai-docs/custom-patterns.md`** - Your project's code patterns (examples included)
+3. **`ai-docs/third-party-apis.md`** - Your external API integrations (examples included)
+4. **`.claude/commands/context-prime.md`** - Adjust paths if your project structure differs
+
+The provided examples (React/Redux/Express/MongoDB/Solana) serve as templates showing HOW to document your actual project.
+
+---
+
+## 🔒 Automation & Safety
+
+Want to enable higher levels of automation? See [AUTOMATION-GUIDE.md](./AUTOMATION-GUIDE.md) for:
+
+- **Permission levels** - From manual to fully autonomous
+- **Settings configuration** - `settings.local.json` setup
+- **Safety considerations** - What to auto-approve vs require confirmation
+- **Master Orchestrator setup** - Running overnight without intervention
+
+---
+
+## 🎓 For Different Project Types
+
+### Frontend-Only
+- Remove backend references in `claude_code_rules.md`
+- Focus on component architecture in `custom-patterns.md`
+
+### Backend-Only
+- Remove frontend references in `claude_code_rules.md`
+- Focus on API design in `custom-patterns.md`
+
+### Monorepo
+- Update path references to include package names
+- Document cross-package dependencies
+
+### Non-JavaScript Projects
+- Customize `claude_code_rules.md` with your language's conventions
+- Update test commands in agent files
+
+---
+
+## 🤝 Contributing
+
+Improvements welcome! Consider:
+
+- **Share patterns** - Useful agent commands for specific frameworks
+- **Create variants** - Specialized versions (Python, Go, Rust, etc.)
+- **Document edge cases** - Help others avoid pitfalls
+
+---
+
+## 📜 License
+
+[Add your license here]
+
+---
+
+## 🙏 Credits
+
+This template implements agentic AI development patterns for Claude Code.
+
+Built with inspiration from the Claude Code community.
+
+---
+
+## ⭐ Star This Repo
+
+If this template helps your workflow, consider starring it to help others discover it!
+
+---
+
+**Ready to start?** Click "Use this template" above or see [SETUP.md](./SETUP.md) for detailed instructions.
+
+**Questions?** Check out the [documentation](#-documentation) or open an issue.

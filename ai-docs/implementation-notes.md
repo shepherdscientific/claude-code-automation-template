@@ -2,6 +2,8 @@
 
 **Last Updated**: 2025-11-12
 
+> **NOTE**: This file contains examples from a reference e-commerce project (React/Vite, Redux Toolkit, Express, MongoDB, PayPal/Solana payments). These serve as templates for documenting YOUR project's implementation decisions. Replace with your actual architectural decisions, performance considerations, and lessons learned.
+
 This document contains technical rationale, design decisions, troubleshooting guides, and lessons learned during development.
 
 ---

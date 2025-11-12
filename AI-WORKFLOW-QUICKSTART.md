@@ -28,6 +28,8 @@ Reusable AI agent prompts:
 - **commands/unit-test-designer.md** - Write comprehensive tests
 - **commands/tester.md** - Validate implementations
 - **commands/spec-queue-manager.md** - Manage spec queue health
+- **commands/master-orchestrator.md** - Autonomous multi-spec execution
+- **commands/template-adapt.md** - Setup customization helper
 
 ## Quick Start for AI Agents
 
@@ -54,6 +56,7 @@ Reusable AI agent prompts:
 
 ### Implementing an Existing Spec
 
+**Manual Mode** (step-by-step):
 ```bash
 # Step 1: Code the highest priority spec
 /coder
@@ -63,6 +66,19 @@ Reusable AI agent prompts:
 
 # Step 3: Validate
 /tester
+```
+
+**Autonomous Mode** (run entire queue):
+```bash
+# Execute all specs autonomously
+/master-orchestrator
+
+# The orchestrator will:
+# - Work through entire spec queue
+# - Make intelligent decisions about priorities
+# - Handle test failures automatically
+# - Create follow-up specs when needed
+# - Run until complete or safety limits reached
 ```
 
 ## The Workflow Loop
@@ -98,6 +114,8 @@ Reusable AI agent prompts:
 | `/unit-test-designer` | Code is done, needs tests | Write comprehensive unit tests |
 | `/tester` | Tests are written | Run validation suite, mark Done or Needs Fix |
 | `/spec-queue-manager` | Check project health | Update queue, flag issues, recommend next action |
+| `/master-orchestrator` | Run development autonomously | Execute entire spec queue with intelligent decision-making |
+| `/template-adapt` | After copying template | Customize template for your project automatically |
 
 ## Spec Status Flow
 

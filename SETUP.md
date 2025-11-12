@@ -6,10 +6,12 @@ This guide will help you set up the agentic AI development workflow in your proj
 
 This template provides a structured workflow for AI-assisted development using Claude Code. It includes:
 
-- **6 specialized AI agents** - Each handles a specific phase of development
+- **7 specialized AI agents** - Each handles a specific phase of development
+- **Autonomous orchestrator** - Run entire development workflows on autopilot
 - **Spec-driven development** - Every feature starts with a detailed specification
 - **Persistent AI memory** - Documentation that AI agents read and update
 - **Work queue management** - Prioritized, numbered specifications
+- **Configurable automation** - From manual to fully autonomous modes
 
 ## Quick Setup (5 minutes)
 
@@ -371,10 +373,96 @@ ln -s .claude-template/.claude/commands/coder.md .claude/commands/coder.md
 4. ✅ Implement it with `/coder`
 5. ✅ Share this guide with your team
 
+## Automation Setup (Optional but Recommended)
+
+Want to enable higher levels of automation? This section will help you configure Claude Code to auto-approve safe operations, reducing friction in your workflow.
+
+### Understanding Automation Levels
+
+**Level 1: Safe (Default)**
+- Manual approval for all edits
+- Good for: Getting started, learning the workflow
+
+**Level 2: Recommended**
+- Auto-approve reads, tests, docs
+- Good for: Daily development, most projects
+
+**Level 3: High Automation**
+- Auto-approve most operations including code edits
+- Good for: Trusted projects, experienced users
+
+**Level 4: Experimental**
+- Maximum automation for overnight runs
+- Good for: Autonomous development sessions
+
+See [AUTOMATION-GUIDE.md](./AUTOMATION-GUIDE.md) for detailed explanations.
+
+### Quick Automation Setup
+
+**Using the setup script** (easiest):
+```bash
+./setup-template.sh --automation recommended
+```
+
+**Manual setup**:
+```bash
+# 1. Copy the template
+cp .claude/settings.local.json.template .claude/settings.local.json
+
+# 2. Edit the file and uncomment your desired level
+# 3. Save and restart Claude Code
+```
+
+### Testing Your Automation
+
+```bash
+# Level 1 (Safe) - Will ask for approval
+/coder
+
+# Level 2+ (Recommended) - Should auto-approve safe operations
+/context-prime
+
+# Level 3+ (High) - Should auto-approve code edits
+/coder
+```
+
+### For Master Orchestrator (Autonomous Runs)
+
+If you want to use `/master-orchestrator` for autonomous development:
+
+**Minimum requirements**:
+- Level 3 automation
+- Working in a development branch
+- Well-defined specs in queue
+
+**Setup**:
+```bash
+# 1. Create development branch
+git checkout -b ai-development
+
+# 2. Enable Level 3 or 4 automation
+cp .claude/settings.local.json.template .claude/settings.local.json
+# Edit and uncomment Level 3 or 4
+
+# 3. Create specs
+/plan-draft
+# Create 3-5 specs
+
+# 4. Start orchestrator
+/master-orchestrator
+
+# 5. Review results
+git log --oneline
+cat logs/master_orchestrator.log
+```
+
+See [AUTOMATION-GUIDE.md](./AUTOMATION-GUIDE.md) for comprehensive setup and safety guidelines.
+
 ## Getting Help
 
 - **Template issues**: Check this SETUP.md file
-- **Workflow questions**: Read AI-WORKFLOW-QUICKSTART.md
+- **Workflow questions**: Read [AI-WORKFLOW-QUICKSTART.md](./AI-WORKFLOW-QUICKSTART.md)
+- **Automation setup**: Read [AUTOMATION-GUIDE.md](./AUTOMATION-GUIDE.md)
 - **Agent behavior**: Review `.claude/claude_code_rules.md`
 - **Spec format**: Check `/specs/template.md`
 

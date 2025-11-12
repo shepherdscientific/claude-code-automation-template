@@ -105,8 +105,8 @@ All spec files MUST follow this pattern:
 
 **Examples**:
 - `001-user-authentication.md`
-- `002-product-catalog-search.md`
-- `003-solana-payment-verification.md`
+- `002-search-feature.md`
+- `003-payment-integration.md`
 
 **Priority Numbering**:
 - Use zero-padded 3-digit numbers (001, 002, 003...)

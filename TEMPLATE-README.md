@@ -15,7 +15,7 @@ This template provides a complete workflow system for AI-assisted software devel
 
 ### 🤖 AI Agent Commands
 
-Six slash commands that orchestrate the development workflow:
+Seven slash commands that orchestrate the development workflow:
 
 | Command | Purpose | When to Use |
 |---------|---------|-------------|
@@ -25,6 +25,7 @@ Six slash commands that orchestrate the development workflow:
 | `/unit-test-designer` | Write comprehensive tests | Code complete, needs tests |
 | `/tester` | Validate implementation | Tests written, ready to validate |
 | `/spec-queue-manager` | Maintain queue health | Weekly check-ins, or when queue seems messy |
+| `/master-orchestrator` | **Autonomous multi-spec execution** | Run development on autopilot |
 
 ### 📚 AI Memory System
 
@@ -101,13 +102,16 @@ Describe a feature and the agent will create a detailed specification.
 claude-code-automation-template/
 ├── .claude/
 │   ├── claude_code_rules.md          # Project coding standards (CUSTOMIZE)
+│   ├── settings.local.json.template  # Automation settings template
 │   └── commands/
 │       ├── context-prime.md          # Codebase analysis agent
 │       ├── plan-draft.md             # Specification creator agent
 │       ├── coder.md                  # Implementation agent
 │       ├── unit-test-designer.md     # Test writing agent
 │       ├── tester.md                 # Validation agent
-│       └── spec-queue-manager.md     # Queue maintenance agent
+│       ├── spec-queue-manager.md     # Queue maintenance agent
+│       ├── master-orchestrator.md    # Autonomous executor agent
+│       └── template-adapt.md         # Setup customization helper
 ├── ai-docs/
 │   ├── README.md                     # Purpose of ai-docs
 │   ├── third-party-apis.md           # External API docs (POPULATE)
