@@ -2,15 +2,17 @@
 
 > **Transform your development workflow with AI-powered automation**
 
-A production-ready template for implementing agentic AI development workflows in any codebase using Claude Code. Features 7 specialized AI agents, spec-driven development, and persistent AI memory.
+A production-ready template for implementing agentic AI development workflows in any codebase using Claude Code. Features 8 specialized AI agents, spec-driven development, and persistent AI memory.
 
 [![Use this template](https://img.shields.io/badge/Use%20this%20template-2ea44f?style=for-the-badge)](../../generate)
+[![License: SSPL](https://img.shields.io/badge/License-SSPL-blue.svg)](LICENSE)
+[![AI Agents](https://img.shields.io/badge/AI%20Agents-8-purple)](.claude/commands)
 
 ---
 
 ## ✨ What You Get
 
-### 🤖 7 Specialized AI Agents
+### 🤖 8 Specialized AI Agents
 
 Pre-configured slash commands that orchestrate your entire development workflow:
 
@@ -23,6 +25,8 @@ Pre-configured slash commands that orchestrate your entire development workflow:
 | `/tester` | Validate implementation | Tests written, ready to validate |
 | `/spec-queue-manager` | Maintain queue health | Weekly check-ins |
 | `/master-orchestrator` | **Autonomous multi-spec execution** | Run development on autopilot |
+| `/template-adapt` | Customize template for your project | After copying template to new project |
+| `/mcp-scan` | **Discover and recommend MCP servers** | Setup phase, or when adding new tools |
 
 ### 📚 Persistent AI Memory
 
@@ -263,7 +267,19 @@ Improvements welcome! Consider:
 
 ## 📜 License
 
-[Add your license here]
+This project is licensed under the **Server Side Public License v1.0 (SSPL-1.0)**.
+
+### What This Means
+
+- ✅ **Free to use, modify, and distribute** for personal and commercial purposes
+- ✅ **Can be used in SaaS applications** with one important condition:
+- ⚠️ **If you offer this as a hosted service**, you must open-source your entire service stack
+
+The SSPL ensures that if cloud providers or companies monetize this template as a hosted service, they must contribute back to the community by open-sourcing their modifications and service infrastructure.
+
+**For most users**: This license works like any other open-source license. Use it freely in your projects!
+
+See [LICENSE](./LICENSE) for full details.
 
 ---
 

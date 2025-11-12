@@ -48,16 +48,127 @@ mkdir -p specs
 
 2. **Copy files from this template:**
    - `.claude/claude_code_rules.md`
-   - `.claude/commands/*.md` (all 6 command files)
+   - `.claude/commands/*.md` (all 8 command files)
    - `ai-docs/README.md`, `third-party-apis.md`, `custom-patterns.md`, `implementation-notes.md`
    - `specs/README.md`, `template.md`
    - `AI-WORKFLOW-QUICKSTART.md`
 
 3. **Continue with customization below**
 
-## Customization Checklist
+## AI-Assisted Customization (Recommended)
 
-After copying the template files, customize them for your project:
+**New!** Instead of manually customizing every file, let AI do the heavy lifting:
+
+### `/template-adapt` - Automatic Template Customization
+
+This agent analyzes your project and automatically updates the template files to match your tech stack.
+
+#### What It Does
+
+1. **Discovers your tech stack**
+   - Reads `package.json`, `requirements.txt`, `Cargo.toml`, etc.
+   - Identifies your framework (React, Vue, Django, Rails, etc.)
+   - Detects your test framework
+   - Finds your build tools
+
+2. **Updates template files automatically**
+   - Modifies `.claude/claude_code_rules.md` with your stack
+   - Updates file paths in `.claude/commands/context-prime.md`
+   - Populates `ai-docs/custom-patterns.md` with discovered patterns
+   - Adjusts test commands in all agent files
+
+3. **Documents what it finds**
+   - Creates project-specific examples
+   - Adds actual code patterns from your codebase
+   - Notes discovered integrations (databases, APIs, etc.)
+
+#### How to Use
+
+```bash
+# After copying template to your project
+cd your-project
+
+# Run in Claude Code
+/template-adapt
+```
+
+#### Example Session
+
+```
+You: /template-adapt
+
+Agent: 🔍 Analyzing your project...
+
+Found:
+  - package.json with Next.js 14.2.1
+  - TypeScript 5.3.0
+  - Tailwind CSS 3.4.1
+  - Vitest for testing
+  - App Router structure (app/ directory)
+
+External integrations detected:
+  - Supabase (env vars: SUPABASE_URL, SUPABASE_ANON_KEY)
+  - OpenAI API (env var: OPENAI_API_KEY)
+
+📝 I will update:
+1. claude_code_rules.md - Set stack to "Next.js 14 + TypeScript + Tailwind"
+2. context-prime.md - Change paths from src/ to app/
+3. custom-patterns.md - Add Server Component patterns
+4. third-party-apis.md - Document Supabase and OpenAI setup
+5. All agent commands - Update test commands to use Vitest
+
+Proceed? (y/n)
+
+You: y
+
+Agent:
+✓ Updated claude_code_rules.md
+✓ Updated context-prime.md
+✓ Populated custom-patterns.md with 4 discovered patterns
+✓ Added Supabase integration docs to third-party-apis.md
+✓ Added OpenAI integration docs to third-party-apis.md
+✓ Updated test commands in 5 agent files
+
+🎉 Template adapted successfully!
+
+Next steps:
+1. Review ai-docs/ files and add project-specific details
+2. Run /context-prime to get a full codebase analysis
+3. Create your first spec with /plan-draft
+```
+
+#### What Gets Updated
+
+| File | Changes |
+|------|---------|
+| `.claude/claude_code_rules.md` | Tech stack, directory structure, test framework |
+| `.claude/commands/context-prime.md` | File paths, analysis commands |
+| `ai-docs/custom-patterns.md` | Discovered code patterns with examples |
+| `ai-docs/third-party-apis.md` | Found API integrations |
+| All agent command files | Test/build commands updated |
+
+#### Manual Review Recommended
+
+After `/template-adapt` runs:
+- ✅ Review `ai-docs/custom-patterns.md` - Add more patterns
+- ✅ Review `ai-docs/third-party-apis.md` - Add API details
+- ✅ Check `.claude/claude_code_rules.md` - Verify conventions
+- ✅ Run `/context-prime` for deeper analysis
+
+#### When Template-Adapt Can't Help
+
+If your project uses:
+- Unconventional directory structure
+- Custom build tools
+- Internal/proprietary frameworks
+
+Then you'll need **Manual Customization** (see below).
+
+---
+
+## Manual Customization Checklist
+
+If you skip `/template-adapt` or need to customize further, use this checklist:
 
 ### 1. Update `.claude/claude_code_rules.md`
 
