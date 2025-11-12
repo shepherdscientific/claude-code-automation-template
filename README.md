@@ -120,6 +120,32 @@ cd my-awesome-project
 - **✅ Traceability** - Track all work through the spec queue
 - **✅ Onboarding** - New AI agents (or humans) run `/context-prime` to understand everything
 - **✅ Automation** - `/master-orchestrator` can work through your entire backlog autonomously
+- **✅ Enhanced Capabilities** - `/mcp-scan` discovers MCP servers to connect Claude to your databases, APIs, and tools
+
+---
+
+## 🔌 MCP Integration (New!)
+
+**Supercharge Claude with Model Context Protocol servers**
+
+The template now includes an MCP scanner that discovers and recommends servers for your stack:
+
+```bash
+# Analyze your project
+/mcp-scan
+
+# Get recommendations like:
+✓ PostgreSQL detected → Install @modelcontextprotocol/server-postgres
+✓ GitHub repo found → Install @modelcontextprotocol/server-github
+✓ Docker detected → Install mcp-server-docker
+```
+
+**What are MCP servers?**
+- Connect Claude to databases, APIs, file systems, and cloud services
+- Thousands of community servers available
+- Your data stays local and secure
+
+**Get started**: See [MCP-SETUP-GUIDE.md](./MCP-SETUP-GUIDE.md) for complete setup instructions.
 
 ---
 
@@ -129,6 +155,7 @@ cd my-awesome-project
 - **[SETUP.md](./SETUP.md)** - Detailed setup and customization guide
 - **[AI-WORKFLOW-QUICKSTART.md](./AI-WORKFLOW-QUICKSTART.md)** - User workflow guide
 - **[AUTOMATION-GUIDE.md](./AUTOMATION-GUIDE.md)** - Deep dive on automation levels and trade-offs
+- **[MCP-SETUP-GUIDE.md](./MCP-SETUP-GUIDE.md)** - Complete MCP server setup guide (**New!**)
 - **[README-TEMPLATE-SECTION.md](./README-TEMPLATE-SECTION.md)** - Section to add to your project's README
 
 ---
@@ -148,7 +175,8 @@ your-project/
 │       ├── tester.md                     # Validator
 │       ├── spec-queue-manager.md         # Queue manager
 │       ├── master-orchestrator.md        # Autonomous executor
-│       └── template-adapt.md             # Setup helper
+│       ├── template-adapt.md             # Setup helper
+│       └── mcp-scan.md                   # MCP server discovery
 ├── ai-docs/
 │   ├── third-party-apis.md               # 👈 POPULATE THIS
 │   ├── custom-patterns.md                # 👈 POPULATE THIS
@@ -156,7 +184,9 @@ your-project/
 ├── specs/
 │   ├── README.md                         # Auto-updated spec queue
 │   └── template.md                       # Spec structure
-└── setup-template.sh                     # Setup automation script
+├── setup-template.sh                     # Setup automation script
+├── MCP-SETUP-GUIDE.md                    # MCP server setup guide
+└── AUTOMATION-GUIDE.md                   # Automation configuration guide
 ```
 
 ---

@@ -15,7 +15,7 @@ This template provides a complete workflow system for AI-assisted software devel
 
 ### 🤖 AI Agent Commands
 
-Seven slash commands that orchestrate the development workflow:
+Eight slash commands that orchestrate the development workflow:
 
 | Command | Purpose | When to Use |
 |---------|---------|-------------|
@@ -26,6 +26,8 @@ Seven slash commands that orchestrate the development workflow:
 | `/tester` | Validate implementation | Tests written, ready to validate |
 | `/spec-queue-manager` | Maintain queue health | Weekly check-ins, or when queue seems messy |
 | `/master-orchestrator` | **Autonomous multi-spec execution** | Run development on autopilot |
+| `/template-adapt` | Customize template for your project | After copying template |
+| `/mcp-scan` | **Discover MCP servers for your stack** | Setup phase, enhancing Claude's capabilities |
 
 ### 📚 AI Memory System
 
