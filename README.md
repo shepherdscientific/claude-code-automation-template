@@ -317,7 +317,7 @@ See [LICENSE](./LICENSE) for full details.
 
 This template implements agentic AI development patterns for Claude Code.
 
-Built with inspiration from the Claude Code community.
+Built with inspiration from [![IndyDevDan](https://img.shields.io/badge/IndyDevDan-%23FF0000.svg?logo=YouTube&logoColor=white)](https://www.youtube.com/@indydevdan)
 
 ---
 
